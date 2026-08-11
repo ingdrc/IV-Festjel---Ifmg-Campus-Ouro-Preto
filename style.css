@@ -1,0 +1,77 @@
+/* Identidade Visual IFMG: Verde, Branco, Cinza e Preto com detalhes em Vermelho */
+:root {
+  --ifmg-green: #006633;
+  --ifmg-green-hover: #004d26;
+  --ifmg-dark: #212529;
+  --ifmg-gray: #f8f9fa;
+  --ifmg-red: #d9534f;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--ifmg-gray);
+  color: var(--ifmg-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: var(--ifmg-green);
+}
+
+.navbar-custom .nav-link,
+.navbar-custom .navbar-brand {
+  color: #ffffff;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #d1e7dd;
+  font-weight: bold;
+}
+
+/* Hero / Banner */
+.hero-banner {
+  background: linear-gradient(rgba(0, 102, 51, 0.75), rgba(0, 0, 0, 0.75)), url('../img/banner.jpg') center/cover no-repeat;
+  color: white;
+  padding: 100px 20px;
+}
+
+/* Botões */
+.btn-ifmg {
+  background-color: var(--ifmg-green);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-ifmg:hover {
+  background-color: var(--ifmg-green-hover);
+  color: #ffffff;
+}
+
+/* Galeria com Efeito Hover */
+.gallery-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Footer */
+footer {
+  background-color: var(--ifmg-dark);
+  color: white;
+  border-top: 4px solid var(--ifmg-green);
+}
